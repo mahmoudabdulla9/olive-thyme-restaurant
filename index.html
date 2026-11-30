@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0c0a">
+  <meta name="description" content="Olive & Thyme — Mediterranean fine dining. Seasonal tasting menus, a curated wine cellar and an evening worth remembering.">
+  <title>Olive & Thyme | Mediterranean Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <svg viewBox="0 0 100 100" class="preloader-ring"><circle cx="50" cy="50" r="46"/></svg>
+      <span>O<i>&</i>T</span>
+    </div>
+    <p>Olive &amp; Thyme</p>
+  </div>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span><i class="dot"></i> Open tonight · 6 PM – 11 PM</span>
+      <span class="topbar-mid">Reservations recommended · <a href="tel:+1234567890">+1 234 567 890</a></span>
+      <span class="topbar-right">123 Main Street, Your City</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav wrap">
+      <a class="brand" href="#home" aria-label="Olive and Thyme home">
+        <span class="brand-mark">O<i>&</i>T</span>
+        <span class="brand-text">Olive <i>&</i> Thyme<small>Mediterranean Fine Dining</small></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#chef">Chef</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-gold nav-mobile-cta" href="#reserve">Book a table</a>
+      </div>
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCart" aria-label="Open your order">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <b id="cartCount">0</b>
+        </button>
+        <a class="btn btn-outline nav-cta" href="#reserve">Book a table</a>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2100&q=85')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2100&q=85')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=2100&q=85')"></div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Est. 2012 · Mediterranean Kitchen <span></span></div>
+          <h1 class="hero-title">
+            <span class="line"><span>The art of</span></span>
+            <span class="line"><span><em>slow dining</em></span></span>
+          </h1>
+          <p>Seasonal tasting menus, olive-wood fire and a cellar of rare vintages — crafted for evenings that deserve to be remembered.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-gold" href="#reserve">Reserve your table</a>
+            <a class="btn btn-ghost" href="#menu">Discover the menu</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-side" aria-hidden="true">
+        <span>Follow us</span><i></i><a href="#contact">IG</a><a href="#contact">FB</a>
+      </div>
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero images">
+        <button class="active" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button>
+      </div>
+      <a class="scroll-down" href="#about" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- Awards strip -->
+    <section class="awards">
+      <div class="wrap awards-inner">
+        <div class="award reveal"><span class="award-stars">★★★</span><b>Best Fine Dining</b><small>City Food Awards 2025</small></div>
+        <div class="award reveal"><span class="award-stars">✦</span><b>Wine Spectator</b><small>Award of Excellence</small></div>
+        <div class="award reveal"><span class="award-stars">★★★★★</span><b>4.9 Guest Rating</b><small>2,400+ verified reviews</small></div>
+        <div class="award reveal"><span class="award-stars">❦</span><b>Top 50 Tables</b><small>Regional Gourmet Guide</small></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img main"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=85" alt="Candle-lit dining room at Olive & Thyme" loading="lazy"></div>
+          <div class="about-img small"><img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=700&q=85" alt="Chef plating a dish" loading="lazy"></div>
+          <div class="about-badge"><b>12</b><span>Years of<br>culinary craft</span></div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="eyebrow left"><span></span> Our Story</div>
+          <h2>Where every plate<br>tells <em>a story</em></h2>
+          <p class="lead">Born on the sun-drenched coasts of the Mediterranean, Olive &amp; Thyme is a love letter to honest ingredients, open fire and generous hospitality.</p>
+          <p>Our kitchen works with small farms, day-boat fishermen and artisan producers. Every menu follows the seasons, every sauce is made from scratch, and every guest is welcomed like family.</p>
+          <div class="about-features">
+            <div><span class="ico">❧</span><b>Farm to table</b><small>Local, seasonal produce</small></div>
+            <div><span class="ico">✧</span><b>Curated cellar</b><small>420+ hand-picked labels</small></div>
+          </div>
+          <div class="signature-row">
+            <span class="signature">Marco Leone</span>
+            <span class="sig-meta"><b>Marco Leone</b><small>Founder &amp; Executive Chef</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stats-bg" aria-hidden="true"></div>
+      <div class="wrap stats-grid">
+        <div class="stat reveal"><b data-count="12">0</b><span>Years of excellence</span></div>
+        <div class="stat reveal"><b data-count="48">0</b><span>Signature dishes</span></div>
+        <div class="stat reveal"><b data-count="420">0</b><span>Wines in our cellar</span></div>
+        <div class="stat reveal"><b data-count="95" data-suffix="K">0</b><span>Happy guests</span></div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu-section section" id="menu">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span></span> Discover <span></span></div>
+          <h2>Our <em>Menu</em></h2>
+          <p>A seasonal selection from our kitchen. Order your favorites for pickup or delivery — or join us at the table.</p>
+        </div>
+        <div class="menu-tools reveal">
+          <div class="filters" id="filters" role="group" aria-label="Filter menu">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="starters">Starters</button>
+            <button class="filter" data-filter="mains">Mains</button>
+            <button class="filter" data-filter="pasta">Pasta &amp; Pizza</button>
+            <button class="filter" data-filter="desserts">Desserts</button>
+            <button class="filter" data-filter="drinks">Drinks</button>
+          </div>
+          <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="menuSearch" type="search" placeholder="Search dishes…" aria-label="Search menu"><kbd>Ctrl K</kbd></label>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="food-card" data-category="starters" data-name="burrata & heirloom tomato" data-price="16.00" data-id="burrata">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=85" alt="Burrata with heirloom tomatoes" loading="lazy"><span class="food-tag">Chef's pick</span></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Burrata &amp; Heirloom Tomato</h3><span class="dots"></span><b>$16</b></div>
+              <p>Creamy Puglian burrata, heirloom tomatoes, aged balsamic, basil oil.</p>
+              <div class="food-foot"><span>Vegetarian · Gluten-free</span><button class="quick-add" aria-label="Add Burrata & Heirloom Tomato to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="starters" data-name="garden fresh bowl" data-price="14.00" data-id="garden">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Garden fresh bowl" loading="lazy"></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Garden Fresh Bowl</h3><span class="dots"></span><b>$14</b></div>
+              <p>Crisp greens, avocado, cherry tomatoes and our lemon-thyme dressing.</p>
+              <div class="food-foot"><span>Vegan</span><button class="quick-add" aria-label="Add Garden Fresh Bowl to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="mains" data-name="dry-aged ribeye" data-price="48.00" data-id="ribeye">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=85" alt="Dry-aged ribeye steak" loading="lazy"><span class="food-tag">Signature</span></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Dry-Aged Ribeye</h3><span class="dots"></span><b>$48</b></div>
+              <p>45-day aged ribeye, olive-wood fire, rosemary jus, smoked potato purée.</p>
+              <div class="food-foot"><span>For the table</span><button class="quick-add" aria-label="Add Dry-Aged Ribeye to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="mains" data-name="seared atlantic salmon" data-price="34.00" data-id="salmon">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=85" alt="Seared salmon fillet" loading="lazy"></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Seared Atlantic Salmon</h3><span class="dots"></span><b>$34</b></div>
+              <p>Crispy-skin salmon, saffron beurre blanc, fennel and citrus salad.</p>
+              <div class="food-foot"><span>Day-boat catch</span><button class="quick-add" aria-label="Add Seared Atlantic Salmon to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="pasta" data-name="truffle tagliatelle" data-price="29.00" data-id="tagliatelle">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85" alt="Hand-cut tagliatelle" loading="lazy"><span class="food-tag">Seasonal</span></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Truffle Tagliatelle</h3><span class="dots"></span><b>$29</b></div>
+              <p>Hand-cut egg pasta, black truffle, parmigiano 36 months, brown butter.</p>
+              <div class="food-foot"><span>Made in-house daily</span><button class="quick-add" aria-label="Add Truffle Tagliatelle to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="pasta" data-name="classic margherita" data-price="18.00" data-id="margherita">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85" alt="Wood-fired margherita pizza" loading="lazy"></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Classic Margherita</h3><span class="dots"></span><b>$18</b></div>
+              <p>San Marzano tomato, fior di latte, basil and Ligurian olive oil.</p>
+              <div class="food-foot"><span>Wood-fired</span><button class="quick-add" aria-label="Add Classic Margherita to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="desserts" data-name="chocolate layer cake" data-price="12.00" data-id="cake">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85" alt="Chocolate layer cake" loading="lazy"></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Grand Chocolate Cake</h3><span class="dots"></span><b>$12</b></div>
+              <p>70% dark chocolate sponge, silky ganache, sea salt and gold leaf.</p>
+              <div class="food-foot"><span>Baked daily</span><button class="quick-add" aria-label="Add Grand Chocolate Cake to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="desserts" data-name="lemon thyme tart" data-price="11.00" data-id="tart">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85" alt="Lemon dessert with berries" loading="lazy"></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Lemon &amp; Thyme Tart</h3><span class="dots"></span><b>$11</b></div>
+              <p>Amalfi lemon curd, thyme shortbread, torched meringue, berries.</p>
+              <div class="food-foot"><span>House favorite</span><button class="quick-add" aria-label="Add Lemon & Thyme Tart to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+          <article class="food-card" data-category="drinks" data-name="sommelier wine pairing" data-price="24.00" data-id="wine">
+            <div class="food-photo"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85" alt="Glass of red wine" loading="lazy"><span class="food-tag">Cellar</span></div>
+            <div class="food-info">
+              <div class="food-title"><h3>Sommelier Pairing</h3><span class="dots"></span><b>$24</b></div>
+              <p>Three glasses chosen by our sommelier to match your evening.</p>
+              <div class="food-foot"><span>3 × 75 ml</span><button class="quick-add" aria-label="Add Sommelier Pairing to order">Add <i>+</i></button></div>
+            </div>
+          </article>
+        </div>
+        <div class="empty-state" id="emptyState" hidden>No dishes match your search. Try another category.</div>
+        <p class="sample-note">Menu items and prices are sample content and can be customized.</p>
+      </div>
+    </section>
+
+    <!-- Quote / parallax -->
+    <section class="quote-band">
+      <div class="quote-bg" aria-hidden="true"></div>
+      <div class="wrap quote-inner reveal">
+        <span class="quote-mark">“</span>
+        <blockquote>Cooking is an act of love. We simply let the ingredients speak — and the evening takes care of the rest.</blockquote>
+        <cite>— Chef Marco Leone</cite>
+      </div>
+    </section>
+
+    <!-- Chef -->
+    <section class="chef section" id="chef">
+      <div class="wrap chef-grid">
+        <div class="chef-copy reveal">
+          <div class="eyebrow left"><span></span> Meet the Chef</div>
+          <h2>Marco <em>Leone</em></h2>
+          <p class="lead">Trained in Lyon and Florence, Marco spent fifteen years in Michelin-starred kitchens before returning to his roots.</p>
+          <p>His cooking is precise yet soulful: open fire, coastal herbs and a deep respect for tradition, reimagined for today. Each season he writes a new tasting menu inspired by the markets of the Mediterranean.</p>
+          <ul class="chef-list">
+            <li><span>2019</span> Chef of the Year — Regional Gourmet Guide</li>
+            <li><span>2022</span> Opened the Olive &amp; Thyme wine cellar</li>
+            <li><span>2025</span> Best Fine Dining — City Food Awards</li>
+          </ul>
+          <a class="btn btn-gold" href="#reserve">Book the tasting menu</a>
+        </div>
+        <div class="chef-visual reveal">
+          <div class="chef-frame"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=85" alt="Executive chef in the kitchen" loading="lazy"></div>
+          <div class="chef-tag"><b>15+</b><span>Years in Michelin<br>starred kitchens</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiences -->
+    <section class="experiences section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span></span> Experiences <span></span></div>
+          <h2>More than <em>a dinner</em></h2>
+        </div>
+        <div class="exp-grid">
+          <article class="exp-card reveal">
+            <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=900&q=85" alt="Private dining room" loading="lazy">
+            <div class="exp-body"><span>01</span><h3>Private Dining</h3><p>An intimate room for up to 18 guests, with a dedicated menu and service.</p></div>
+          </article>
+          <article class="exp-card reveal">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&q=85" alt="Tasting menu course" loading="lazy">
+            <div class="exp-body"><span>02</span><h3>Tasting Menu</h3><p>Seven seasonal courses that tell the story of the Mediterranean coast.</p></div>
+          </article>
+          <article class="exp-card reveal">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=85" alt="Bar and wine cellar" loading="lazy">
+            <div class="exp-body"><span>03</span><h3>Wine &amp; Cocktail Bar</h3><p>Rare vintages and signature cocktails, served by our sommeliers.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery section" id="gallery">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span></span> Gallery <span></span></div>
+          <h2>Moments at <em>our table</em></h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="g-item g-tall reveal" data-src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=85"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Plated dish" loading="lazy"></button>
+          <button class="g-item reveal" data-src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=85"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Grilled skewers" loading="lazy"></button>
+          <button class="g-item reveal" data-src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=85"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant interior" loading="lazy"></button>
+          <button class="g-item g-wide reveal" data-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=85"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80" alt="Dinner table setting" loading="lazy"></button>
+          <button class="g-item reveal" data-src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1600&q=85"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80" alt="Dessert" loading="lazy"></button>
+          <button class="g-item reveal" data-src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=1600&q=85"><img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80" alt="Pasta dish" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span></span> Guest Book <span></span></div>
+          <h2>Kind <em>words</em></h2>
+        </div>
+        <div class="t-slider reveal" id="tSlider">
+          <div class="t-track">
+            <figure class="t-slide active"><div class="t-stars">★★★★★</div><blockquote>“An unforgettable evening. The tasting menu was a journey and the service felt effortless — we're already planning our next visit.”</blockquote><figcaption><b>Sarah M.</b><span>Anniversary dinner</span></figcaption></figure>
+            <figure class="t-slide"><div class="t-stars">★★★★★</div><blockquote>“The ribeye is the best I've had outside of Florence. The sommelier's pairing was spot on. Pure class from start to finish.”</blockquote><figcaption><b>James R.</b><span>Food critic</span></figcaption></figure>
+            <figure class="t-slide"><div class="t-stars">★★★★★</div><blockquote>“We hosted our company dinner in the private room. Elegant, warm, and every detail was taken care of. Highly recommended.”</blockquote><figcaption><b>Lina K.</b><span>Private event</span></figcaption></figure>
+          </div>
+          <div class="t-nav">
+            <button id="tPrev" aria-label="Previous review">←</button>
+            <div class="t-dots" id="tDots"><span class="active"></span><span></span><span></span></div>
+            <button id="tNext" aria-label="Next review">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="reserve" id="reserve">
+      <div class="reserve-bg" aria-hidden="true"></div>
+      <div class="wrap reserve-grid">
+        <div class="reserve-copy reveal">
+          <div class="eyebrow left"><span></span> Reservations</div>
+          <h2>Book <em>your table</em></h2>
+          <p>Secure your evening with us. For parties larger than 10 or private events, please call us directly.</p>
+          <div class="reserve-hours">
+            <div><span>Mon – Thu</span><b>6:00 PM – 11:00 PM</b></div>
+            <div><span>Fri – Sat</span><b>6:00 PM – 12:00 AM</b></div>
+            <div><span>Sunday</span><b>12:00 PM – 10:00 PM</b></div>
+          </div>
+          <a class="reserve-phone" href="tel:+1234567890"><span>Call us</span>+1 234 567 890</a>
+        </div>
+        <form class="reserve-form reveal" id="reserveForm" novalidate>
+          <h3>Reservation request</h3>
+          <div class="form-row">
+            <label><span>Full name</span><input name="name" type="text" required autocomplete="name" placeholder="Your name"></label>
+            <label><span>Phone</span><input name="phone" type="tel" required autocomplete="tel" placeholder="+1 000 000 000"></label>
+          </div>
+          <div class="form-row three">
+            <label><span>Date</span><input name="date" type="date" required id="resDate"></label>
+            <label><span>Time</span>
+              <select name="time" required>
+                <option value="">Select</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option>
+              </select>
+            </label>
+            <label><span>Guests</span>
+              <select name="guests" required>
+                <option value="2">2 guests</option><option value="1">1 guest</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="8">8 guests</option><option value="10">10 guests</option>
+              </select>
+            </label>
+          </div>
+          <label><span>Special requests</span><textarea name="notes" rows="3" placeholder="Allergies, celebrations, seating preferences…"></textarea></label>
+          <p class="form-error" id="formError" hidden>Please fill in your name, phone, date and time.</p>
+          <button class="btn btn-gold btn-block" type="submit">Request reservation</button>
+          <small class="form-note">Demo form — no reservation is actually sent.</small>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-card reveal"><span class="c-ico">⌖</span><h3>Location</h3><p>123 Main Street<br>Your City, Your Country</p><a href="https://maps.google.com/?q=123+Main+Street" target="_blank" rel="noopener">Get directions →</a></div>
+        <div class="contact-card reveal"><span class="c-ico">☏</span><h3>Reservations</h3><p>+1 234 567 890<br>hello@oliveandthyme.example</p><a href="tel:+1234567890">Call now →</a></div>
+        <div class="contact-card reveal"><span class="c-ico">◷</span><h3>Opening hours</h3><p>Mon – Sat: 6 PM – late<br>Sunday: 12 PM – 10 PM</p><a href="#reserve">Book a table →</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-top">
+      <div class="footer-brand-col">
+        <a class="brand" href="#home"><span class="brand-mark">O<i>&</i>T</span><span class="brand-text">Olive <i>&</i> Thyme<small>Mediterranean Fine Dining</small></span></a>
+        <p>Seasonal Mediterranean cuisine, crafted with patience and served with warmth since 2012.</p>
+        <div class="socials"><a href="#contact" aria-label="Instagram">IG</a><a href="#contact" aria-label="Facebook">FB</a><a href="#contact" aria-label="TikTok">TT</a><a href="#contact" aria-label="TripAdvisor">TA</a></div>
+      </div>
+      <div class="footer-col"><h4>Explore</h4><a href="#about">Our story</a><a href="#menu">Menu</a><a href="#chef">The chef</a><a href="#gallery">Gallery</a></div>
+      <div class="footer-col"><h4>Visit</h4><p>123 Main Street<br>Your City</p><p>+1 234 567 890</p></div>
+      <div class="footer-col newsletter"><h4>Newsletter</h4><p>Seasonal menus and private events, straight to your inbox.</p>
+        <form id="newsletterForm" class="news-form"><input type="email" placeholder="Your email" aria-label="Email address" required><button aria-label="Subscribe">→</button></form>
+      </div>
+    </div>
+    <div class="wrap footer-bottom"><span>© 2026 Olive &amp; Thyme. All rights reserved.</span><span>Demo website · Crafted with care ✦</span></div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Cart -->
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your order" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow left small"><span></span> Your selection</span><h2>Your order <span id="drawerCount">(0)</span></h2></div><button class="close-btn" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><b id="subtotal">$0.00</b></div><p>Taxes and delivery are calculated at checkout.</p><button class="btn btn-gold btn-block checkout-btn" id="checkoutBtn">Proceed to checkout</button><small>Demo interaction — no payment is processed.</small></div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="close-btn" id="lightboxClose" aria-label="Close image">×</button><img id="lightboxImg" alt=""></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="orderModal">
+    <div class="order-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-btn modal-close" id="closeModal" aria-label="Close">×</button>
+      <span class="modal-icon">✦</span>
+      <h2 id="modalTitle">Thank you</h2>
+      <p id="modalText">Your demo order is ready. On a live website this step connects to WhatsApp or an online ordering system.</p>
+      <div class="modal-total" id="modalTotalRow">Order total <b id="modalTotal">$0.00</b></div>
+      <button class="btn btn-gold btn-block" id="doneBtn">Wonderful</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
